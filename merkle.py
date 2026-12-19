@@ -1,11 +1,5 @@
 from hash_func import hash
 
-records = ["Adema received 1000 tenge",
-           "Adema got 100 points",
-           "Adema is Seifullina",
-           "Adema studies in AITU"]
-
-
 def merkle(records):
     if len(records) == 0:
         raise ValueError("There is no record")
@@ -14,7 +8,6 @@ def merkle(records):
 
     for record in records:
         hashes.append(hash(record))
-        print(record, "is", hash(record))
 
     while len(hashes) > 1:
         if len(hashes) % 2 !=0:
@@ -27,4 +20,14 @@ def merkle(records):
 
         hashes = new_hashes
     return hashes[0]
-print(merkle(records))
+
+if __name__ == "__main__":
+    records = ["Adema received 1000 tenge",
+               "Adema got 100 points",
+               "Adema is Seifullina",
+               "Adema studies in AITU"]
+
+    for record in records:
+        print(record, "is", hash(record))
+
+    print(merkle(records))
