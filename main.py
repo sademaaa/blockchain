@@ -29,7 +29,7 @@ miner = input("Miner's name: ")
 while True:
     data = load(miner)
     print("\n=== My Blockchain ===")
-    print("Author: Adema | Interface: handmade")
+    print("Author: Adema | Interface: automatic")
     print(f"Miner: {miner} | File: data.json | Blocks: {len(data['blocks'])}")
 
     print("\n1) Add a record")
