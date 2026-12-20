@@ -24,6 +24,8 @@ def auto_proof_artificial(data):
 
 miner = input("Miner's name: ")
 
+
+
 while True:
     data = load(miner)
     print("\n=== My Blockchain ===")

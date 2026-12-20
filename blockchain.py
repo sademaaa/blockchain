@@ -37,7 +37,7 @@ def load(miner):
         with open("data.json", "r") as file:
             return json.load(file)
 
-    except FileNotFoundError:
+    except FileNotFoundError: #suggested
         data = {
             "blocks": [genesis(miner)],
             "pending_records": []
