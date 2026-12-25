@@ -3,6 +3,8 @@ from merkle import merkle_proof, verify_proof
 from blockchain import load, save
 from mining import mining
 from verification import verify
+from signature import verify as verify_signature
+from wallet import create_account, load_wallet, balance
 
 def auto_proof_artificial(data):
     num = int(input("Enter block number: "))
@@ -38,6 +40,8 @@ while True:
     print("4) Verify")
     print("5) Show blocks and block details")
     print("6) Check a record with a Merkle proof")
+    print("7) Create an account")
+    print("8) Show accounts and balances")
     print("0) Exit")
 
     choice = input("Choose an option: ")
@@ -61,6 +65,17 @@ while True:
         print(json.dumps(data["blocks"], indent=4))
     elif choice == "6":
         auto_proof_artificial(data)
+    elif choice == "7":
+        name = input("Account name: ")
+        try:
+            print("Address:", create_account(name, miner))
+            print("100 coins will arrive after mining")
+        except ValueError as error:
+            print(error)
+    elif choice == "8":
+        for name, account in load_wallet().items():
+            print(name, "-", balance(account["address"], miner), "coins")
+            print("Address:", account["address"])
     elif choice == "0":
         break
     else:
