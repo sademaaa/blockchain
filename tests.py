@@ -1,6 +1,6 @@
 import os
 import tempfile
-from pkgutil import read_code
+
 
 from hash_func import hash
 from merkle import merkle_proof, merkle, verify_proof

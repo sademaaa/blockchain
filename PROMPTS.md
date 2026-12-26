@@ -47,3 +47,4 @@ AI assistance:
 AI assistance:
 - Helped to find syntax error in the code
 
+ 
