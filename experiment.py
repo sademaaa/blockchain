@@ -6,7 +6,7 @@ from staking import create_block
 from verification import verify
 from wallet import create_account, send
 
-BLOCKS = 200
+BLOCKS = 100
 STAKES = {"Alice": 50, "Bob": 30, "Carol": 20}
 
 
