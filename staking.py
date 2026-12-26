@@ -6,6 +6,7 @@ from transactions import (get_utxo, get_names, check_records, reward_transaction
 
 
 def get_stakes(utxo):
+    """Address -> sum of its locked coins."""
     stakes = {}
     for output in utxo.values():
         if output["locked"]:
@@ -15,6 +16,11 @@ def get_stakes(utxo):
 
 
 def choose_validator(stakes, prev_hash, number):
+    """
+    Stakes 50, 30, 20 make a line of 100 coins: 0-49, 50-79, 80-99.
+    The hash gives a point on this line, its owner creates the block.
+    Everyone has the same data, so everyone gets the same answer.
+    """
     total = sum(stakes.values())
     if total == 0:
         raise ValueError("there are no locked coins, nobody can create a block")
@@ -42,7 +48,7 @@ def create_block(user):
     if private_key is None:
         raise ValueError(f"this wallet has no key, it is the turn of {names[validator]}")
 
-
+    # check the waiting list again before it goes into the block
     good, errors = check_records(data["pending_records"], get_utxo(blocks), names)
     for error in errors:
         print("Rejected:", error)
@@ -55,15 +61,3 @@ def create_block(user):
     data["pending_records"].clear()
     save(data)
     return block
-
-
-def show_validators(data):
-    names = get_names(data["blocks"])
-    stakes = get_stakes(get_utxo(data["blocks"]))
-    total = sum(stakes.values())
-    if total == 0:
-        print("There are no validators")
-        return
-    for address, stake in stakes.items():
-        print(f"{names[address]} - stake: {stake} ({stake / total:.0%})")
-    print("Next block:", names[next_validator(data)])

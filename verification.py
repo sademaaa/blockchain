@@ -7,6 +7,14 @@ from transactions import (read_transaction, read_transactions, apply_transaction
                           check_system, check_records, make_output,
                           GENESIS_STAKE, FAUCET, REWARD)
 
+def find_error(blocks):
+    if not blocks:
+        return "Blockchain is empty"
+
+    utxo = {}
+    names = {}
+    prev_hash = None
+
 def check_genesis(block):
     if len(block["records"]) != 1:
         raise ValueError("genesis must have one transaction")

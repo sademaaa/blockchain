@@ -3,111 +3,18 @@
         {
             "header": {
                 "number": 0,
-                "time": 1797774559.4242227,
+                "time": 1798310075.835118,
                 "previous_hash": null,
-                "merkle_root": "cfeadd1353bcc2d50a484de47f12069ea0fce82ae748ff27b54559ddd028f443",
-                "miner": "Ray",
-                "nonce": 0
+                "merkle_root": "5ae30243e7f2c7665337c1f7f387532dfde356df2979be7f3c016adfe6b61c52",
+                "validator": null
             },
             "records": [
-                "hiii"
+                "{\"id\": \"52cdf3dae832e99b51441936194134d929e4530ef5089a0512cc0e6503d1273e\", \"inputs\": [], \"note\": \"Adema\", \"outputs\": [{\"address\": \"10001:d52cd47dbb709088dd59ea1c66756a94926b34cf159efda0db5a61afb3e16295288873e115b36403cabf91fe5f99a61032f1997a88478cb533d5dc413a18b6014e2fcee90d50773debbc519a8e4043a8d2095c9d30b65b68a5b194bcca24cf3ff5af69a5b847d84fd0fd3ee55126ef48b714e18af8d7c5abd19a850600a24219\", \"amount\": 50, \"locked\": true}], \"timestamp\": 1798310075.830026, \"type\": \"genesis\"}"
             ],
-            "hash": "d1283e3ba76c980618a55441d45b96101a620ad1d99333b1a17cd57d6be6e4f8"
-        },
-        {
-            "header": {
-                "number": 1,
-                "time": 1797774584.662376,
-                "previous_hash": "d1283e3ba76c980618a55441d45b96101a620ad1d99333b1a17cd57d6be6e4f8",
-                "merkle_root": "dcf282aacb679ca1e9678e67b8d74605dcc11025b6e7b56e4e5845fb5005ba64",
-                "miner": "Ray",
-                "nonce": 73
-            },
-            "records": [
-                "reward - Ray: 50",
-                "Adema send then received money"
-            ],
-            "hash": "0056e1a8c0d856cbf5daea98c4877166abe5e9b350b35c245caa040643e6b4a4"
-        },
-        {
-            "header": {
-                "number": 2,
-                "time": 1797787497.0860164,
-                "previous_hash": "0056e1a8c0d856cbf5daea98c4877166abe5e9b350b35c245caa040643e6b4a4",
-                "merkle_root": "75b695184a78c5cffd5fb3b828a59f29378091976c6b033efcb43517acd7e313",
-                "miner": "Bob",
-                "nonce": 399
-            },
-            "records": [
-                "reward - Bob: 50",
-                "Adema sent Bob 5 tenge",
-                "4",
-                "Kamila sent 100 dollars to Adema",
-                "Bob sent Kamila 300 tenge",
-                "Adema sent Bob 1000 dollars"
-            ],
-            "hash": "002dc198cdf343a7e910936a5ef5ee191b60283f7b8492df1c8ec05cc9e1c769"
-        },
-        {
-            "header": {
-                "number": 3,
-                "time": 1797787659.5255241,
-                "previous_hash": "002dc198cdf343a7e910936a5ef5ee191b60283f7b8492df1c8ec05cc9e1c769",
-                "merkle_root": "706e24454cda2719e0ba90c8bcab64e736da30229c524db54657ec9be910c5e8",
-                "miner": "Bob",
-                "nonce": 376
-            },
-            "records": [
-                "reward - Bob: 50"
-            ],
-            "hash": "00b87531fa41aee270166cdeb2c787438c146a76f541dd08deb24d8b9c56e272"
-        },
-        {
-            "header": {
-                "number": 4,
-                "time": 1797787701.7831368,
-                "previous_hash": "00b87531fa41aee270166cdeb2c787438c146a76f541dd08deb24d8b9c56e272",
-                "merkle_root": "706e24454cda2719e0ba90c8bcab64e736da30229c524db54657ec9be910c5e8",
-                "miner": "Bob",
-                "nonce": 129
-            },
-            "records": [
-                "reward - Bob: 50"
-            ],
-            "hash": "006a632fdbacfd479e2b8783585843425fd27315c7eb0db2de9eca28d885da2b"
-        },
-        {
-            "header": {
-                "number": 5,
-                "time": 1798097844.2911863,
-                "previous_hash": "006a632fdbacfd479e2b8783585843425fd27315c7eb0db2de9eca28d885da2b",
-                "merkle_root": "b0d46c0b64ac3a248b971de5e7556dce02a89c463b5ded14c78bb7de7e281f44",
-                "miner": "Adema",
-                "nonce": 278
-            },
-            "records": [
-                "reward - Adema: 50",
-                "Adema sent 200 coins to Amina"
-            ],
-            "hash": "00d03b9efbbe10ccbd2224dbfba49559738fe074628d19844d999561f5d81954"
-        },
-        {
-            "header": {
-                "number": 6,
-                "time": 1798098156.2511237,
-                "previous_hash": "00d03b9efbbe10ccbd2224dbfba49559738fe074628d19844d999561f5d81954",
-                "merkle_root": "404f3351472e6561aa51f8f1f58a35b625ecc267522df7603f7de2631ee9b08a",
-                "miner": "Adema",
-                "nonce": 281
-            },
-            "records": [
-                "reward - Adema: 50",
-                "Adema sent 100 coins"
-            ],
-            "hash": "00f01e9bba3837ddc2365b41c67ee3faefc57a9ca9f8fc4fd854801a802f7fde"
+            "hash": "b40a3be9983fff89d6b1bdfa1132f9baecf50cc754658f79e91d5677d59594fe"
         }
     ],
     "pending_records": [
-        "{\"inputs\": [], \"outputs\": [{\"address\": \"10001:d52cd47dbb709088dd59ea1c66756a94926b34cf159efda0db5a61afb3e16295288873e115b36403cabf91fe5f99a61032f1997a88478cb533d5dc413a18b6014e2fcee90d50773debbc519a8e4043a8d2095c9d30b65b68a5b194bcca24cf3ff5af69a5b847d84fd0fd3ee55126ef48b714e18af8d7c5abd19a850600a24219\", \"amount\": 100}], \"time\": 1798223410.58036, \"type\": \"faucet\"}"
+        "{\"id\": \"ab8695fe408589242ebc9a38e10f07f1cb541826e6c62d5cfebc8e71f6c2b0b4\", \"inputs\": [], \"note\": \"Bob\", \"outputs\": [{\"address\": \"10001:b2e192b7f55aa0a75a7b3189287a4ebb50d5abb030ca4eda8e82e0fb02ad95ed9a0b88acdccae05060294029404af9ff9d3047403f536af7c7eaa5e4c718171ecc18011b1ba39e77e7351cc35ac40892de99310d147f3f24d576e821c08aff393e4590784cd08cb8a15bd83c8e9db70c2339532bd68dbaa7421aa962607cc1e3\", \"amount\": 100, \"locked\": false}], \"timestamp\": 1798310365.7331614, \"type\": \"faucet\"}"
     ]
 }

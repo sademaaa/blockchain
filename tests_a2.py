@@ -10,6 +10,7 @@ from verification import verify
 from transactions import make_output, make_transaction, get_utxo
 from wallet import create_account, balance, send, submit
 from attacks import show_attacks
+from explorer import history, find_transaction
 
 
 # check task 1
@@ -350,6 +351,47 @@ with tempfile.TemporaryDirectory() as folder:
         assert verify("Adema")
 
         print("Full verification works")
+
+
+        # check task 7: account history and transaction search
+
+        rows = history(data, alice)
+
+        assert (1, "faucet", "-", 100) in rows
+        assert (2, "transfer", "to Bob", -30) in rows
+        assert (3, "stake", "to locked", -50) in rows
+        assert (4, "unstake", "from locked", 20) in rows
+
+        assert (2, "transfer", "from Alice", 30) in history(data, bob)
+
+
+        # check available balance
+
+        assert sum(row[3] for row in rows) == balance(alice, "Adema")
+
+
+        # check pending transaction
+
+        txid = send("transfer", "Alice", "Bob", 5, "Transfer", "Adema")
+
+        assert find_transaction(load("Adema"), txid)[0] is None
+
+
+        # check confirmed transaction
+
+        create_block("Adema")
+
+        assert find_transaction(load("Adema"), txid)[0] == 5
+
+
+        # check nonexistent transaction
+
+        rejected(
+            "not found", find_transaction,
+            load("Adema"), "abc123xyz"
+        )
+
+        print("Explorer works")
 
 
         # check wallet without validator key
